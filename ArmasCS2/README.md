@@ -1,6 +1,47 @@
+# ArmasCS2
+
+Este proyecto es una aplicación de inventario de armas desarrollada con React, TypeScript, Redux Toolkit y Bootstrap.
+
+
+## Instalación
+1. Clona el repositorio:
+  ```sh
+  git clone https://github.com/NachoIgartua2/ArmasCS2.git
+  cd ArmasCS2
+  ```
+2. Instala las dependencias:
+  ```sh
+  npm install
+  ```
+
+## Uso
+Para iniciar la aplicación en modo desarrollo:
+```sh
+npm run dev
+```
+La app estará disponible en http://localhost:5173 o el puerto que indique la terminal.
+
+## Tecnologías principales
+- React + Vite
+- TypeScript
+- Redux Toolkit
+- Bootstrap 5
+
+## Estructura principal
+- `src/arma/ArmaInventario.tsx`: Componente principal del inventario
+- `src/arma/armaSlice.ts`: Lógica de estado global (Redux)
+- `src/app/store.ts`: Configuración del store
+
+## Notas
+- El estado del inventario se guarda temporalmente en localStorage.
+- El diseño es responsivo y utiliza componentes de Bootstrap.
+
+---
+
+Para dudas o mejoras, edita este README o me decis a mi directamente.
 # React + TypeScript + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+
 
 Currently, two official plugins are available:
 
