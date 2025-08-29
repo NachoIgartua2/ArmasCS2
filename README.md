@@ -8,6 +8,7 @@ Este proyecto es una aplicación de inventario de armas desarrollada con React, 
   ```sh
   git clone https://github.com/NachoIgartua2/ArmasCS2.git
   cd ArmasCS2
+  cd ArmasCS2 (otra vez, por la carpeta)
   ```
 2. Instala las dependencias:
   ```sh
